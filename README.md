@@ -43,13 +43,13 @@ The system coordinates a multi-agent pipeline orchestrated via LangGraph:
 
 Interactive diagrams of the tutor's architecture, turn lifecycle, and lesson flow.
 
-- 🌐 **Interactive Diagram Hub (GitHub Pages)**: [https://vamshi494.github.io/Voice-AI-maths-tutor/](https://vamshi494.github.io/Voice-AI-maths-tutor/)
+- 🌐 **Interactive Diagram Hub (GitHub Pages)**: [https://jyothikareddy28.github.io/Voice_AI_Maths_Tutor/](https://jyothikareddy28.github.io/Voice_AI_Maths_Tutor/)
 - 🖼️ **Visual Gallery & Previews**: [`docs/diagrams/README.md`](docs/diagrams/README.md)
 
 #### Direct Interactive Links
-- **System Architecture**: [Web Interactive](https://vamshi494.github.io/Voice-AI-maths-tutor/diagrams/01-system-architecture.html) · [Source File](docs/diagrams/01-system-architecture.html)
-- **Turn Lifecycle Sequence**: [Web Interactive](https://vamshi494.github.io/Voice-AI-maths-tutor/diagrams/02-turn-lifecycle-sequence.html) · [Source File](docs/diagrams/02-turn-lifecycle-sequence.html)
-- **Chapter Page Flow**: [Web Interactive](https://vamshi494.github.io/Voice-AI-maths-tutor/diagrams/04-chapter-page-flow.html) · [Source File](docs/diagrams/04-chapter-page-flow.html)
+- **System Architecture**: [Web Interactive](https://jyothikareddy28.github.io/Voice_AI_Maths_Tutor/diagrams/01-system-architecture.html) · [Source File](docs/diagrams/01-system-architecture.html)
+- **Turn Lifecycle Sequence**: [Web Interactive](https://jyothikareddy28.github.io/Voice_AI_Maths_Tutor/diagrams/02-turn-lifecycle-sequence.html) · [Source File](docs/diagrams/02-turn-lifecycle-sequence.html)
+- **Chapter Page Flow**: [Web Interactive](https://jyothikareddy28.github.io/Voice_AI_Maths_Tutor/diagrams/04-chapter-page-flow.html) · [Source File](docs/diagrams/04-chapter-page-flow.html)
 
 ---
 
